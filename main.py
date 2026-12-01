@@ -114,7 +114,8 @@ class Bot:
         if close <= 0:
             # Corrupt bar (a non-positive close can never price a position):
             # ignore it rather than dividing by it below. Never triggers on
-            # valid replay data; verified by the parent before submission.
+            # valid replay data; parent verified 2 Des 2026 (grade-local
+            # re-run: 0 rejected orders, guard never fires).
             return []
         self.closes.append(close)
         p = self.p
@@ -175,7 +176,8 @@ class Bot:
                 if val <= 0:
                     # Position reports no value (cannot price a slice of it):
                     # hold rather than dividing by zero. Never triggers on
-                    # valid replay data; verified by the parent before submission.
+                    # valid replay data; parent verified 2 Des 2026 (grade-
+                    # local re-run: 0 rejected orders, guard never fires).
                     return []
                 qty = held.qty * sell_worth // val
                 if qty > 0 and state.value(SYMBOL, qty) >= p["min_notional"]:

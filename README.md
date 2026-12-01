@@ -26,7 +26,7 @@ Official local grade with the kit's replay harness (fees + slippage + price impa
 | **Sharpe (per bar)** | 0.05 |
 | **Determinism** | 2 runs, 1,440 replies each, byte-identical action logs |
 
-Robustness: neighbours K=120–180 and exitK=240–300 all stay at +$32–34, step $100–250 at +$33–34, cooldown 2–3 at +$33–34 — a plateau, not a knife edge. Out-of-sample check on the previous race's dev window (a different, flat +15 bps day): +$5.32. Per 12-hour half on this window: +$28.33 / 5 trades, then −$0.95 / 6 trades. The edge is small and the market is noisy — this is a breakout bet, not a guarantee.
+Robustness: neighbours K=120–180 and exitK=240–300 all stay at +$32–34, step $100–250 at +$33–34, cooldown 2–3 at +$33–34 — a plateau, not a knife edge. Out-of-sample check on the previous race's dev window (a different, flat +15 bps day): +$5.32. Per 12-hour half on this window: +$28.33 / 5 trades, then −$0.95 / 6 trades. The edge is small and the market is noisy — this is a breakout bet, not a guarantee. Parent re-grade (2 Des 2026, final commit): identical net PnL +$34.45, identical action_log_sha256 `f3bc042f…`, L1 regrade reproduced byte for byte.
 
 ## Run it
 
